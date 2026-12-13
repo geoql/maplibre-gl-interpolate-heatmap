@@ -1,6 +1,6 @@
 {
   "name": "@geoql/maplibre-gl-interpolate-heatmap",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "exports": "./dist/index.js",
   "publish": {
     "include": [

@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.7](https://github.com/geoql/maplibre-gl-interpolate-heatmap/compare/v0.1.6...v0.1.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **release:** keep the published peer range, and let GitHub sign the release ([b8bd549](https://github.com/geoql/maplibre-gl-interpolate-heatmap/commit/b8bd5498fbd01c257e7f765364fc4e722cefacb3))
+* **release:** keep the published peer range, and let GitHub sign the release ([daaf8e6](https://github.com/geoql/maplibre-gl-interpolate-heatmap/commit/daaf8e6772f6e095293f2eca468aa00a999019ee))
+
+
+### Miscellaneous
+
+* **deps:** upgrade every dependency to its latest release ([#801](https://github.com/geoql/maplibre-gl-interpolate-heatmap/issues/801)) ([b56ae90](https://github.com/geoql/maplibre-gl-interpolate-heatmap/commit/b56ae9047ca9d91a14ddf37a9cee7728402d2938))
+
 ## [0.1.6](https://github.com/geoql/maplibre-gl-interpolate-heatmap/compare/v0.1.5...v0.1.6) (2026-10-28)
 
 
