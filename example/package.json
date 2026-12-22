@@ -23,7 +23,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/geojson": "^7946.0.16",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vue-tsc": "^3.4.1",
     "wrangler": "^4.173.1"
   }
